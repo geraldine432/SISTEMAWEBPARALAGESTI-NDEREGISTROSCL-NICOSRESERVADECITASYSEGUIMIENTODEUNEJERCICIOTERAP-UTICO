@@ -1,0 +1,45 @@
+from django.contrib import admin
+from django.contrib.auth import views as auth_views
+from django.urls import path
+from core import views
+from core.forms import FimedAuthenticationForm
+
+urlpatterns = [
+    path("admin/", admin.site.urls),
+    path("", views.public_home, name="home"),
+    path("panel/", views.dashboard, name="dashboard"),
+    path("login/", auth_views.LoginView.as_view(template_name="login.html", authentication_form=FimedAuthenticationForm), name="login"),
+    path("contrasena/", views.password_code_request, name="password_code_request"),
+    path("contrasena/verificar/", views.password_code_verify, name="password_code_verify"),
+    path("logout/", auth_views.LogoutView.as_view(), name="logout"),
+    path("usuarios/roles/", views.user_roles, name="user_roles"),
+    path("pacientes/", views.patients, name="patients"),
+    path("historiales/", views.clinical_records, name="clinical_records"),
+    path("pacientes/nuevo/", views.patient_new, name="patient_new"),
+    path("pacientes/<int:pk>/foto/", views.patient_photo, name="patient_photo"),
+    path("pacientes/<int:pk>/historia/editar/", views.patient_history_edit, name="patient_history_edit"),
+    path("pacientes/<int:pk>/", views.patient_detail, name="patient_detail"),
+    path("pacientes/<int:pk>/editar/", views.patient_edit, name="patient_edit"),
+    path("pacientes/<int:patient_id>/documentos/subir/", views.patient_document_upload, name="patient_document_upload"),
+    path("documentos/<int:document_id>/descargar/", views.patient_document_download, name="patient_document_download"),
+    path("pacientes/<int:patient_id>/sesiones/nueva/", views.clinical_record_new, name="clinical_record_new"),
+    path("pacientes/<int:patient_id>/ejercicios/nuevo/", views.exercise_new, name="exercise_new"),
+    path("ejercicios/<int:exercise_id>/seguimiento/", views.exercise_progress, name="exercise_progress"),
+    path("citas/<int:appointment_id>/ejercicio/grabacion/", views.exercise_session_create, name="exercise_session_create"),
+    path("ejercicio/sesion/<int:session_id>/aprobar/", views.exercise_session_approve, name="exercise_session_approve"),
+    path("ejercicio/sesion/<uuid:token>/", views.exercise_session_patient, name="exercise_session_patient"),
+    path("ejercicio/sesion/<uuid:token>/video/", views.exercise_session_video, name="exercise_session_video"),
+    path("citas/", views.appointments, name="appointments"),
+    path("citas/nueva/", views.appointment_new, name="appointment_new"),
+    path("citas/<int:pk>/editar/", views.appointment_edit, name="appointment_edit"),
+    path("citas/<int:pk>/<str:status>/", views.appointment_status, name="appointment_status"),
+    path("notificaciones/<int:pk>/leida/", views.notification_read, name="notification_read"),
+    path("analisis-movimiento/", views.pose_analysis, name="pose_analysis"),
+    path("citas/<int:appointment_id>/videollamada/crear/", views.video_session_start, name="video_session_start"),
+    path("analisis-movimiento/videollamada/<int:session_id>/", views.video_call_host, name="video_call_host"),
+    path("videollamada/<uuid:token>/", views.video_call_patient, name="video_call_patient"),
+    path("videollamada/senal/<int:session_id>/", views.video_signal_exchange, name="video_signal_exchange"),
+    path("asistente/", views.assistant, name="assistant"),
+    path("asistente/mensaje/", views.assistant_message, name="assistant_message"),
+    path("asistente/disponibilidad/", views.assistant_booking, name="assistant_booking"),
+]

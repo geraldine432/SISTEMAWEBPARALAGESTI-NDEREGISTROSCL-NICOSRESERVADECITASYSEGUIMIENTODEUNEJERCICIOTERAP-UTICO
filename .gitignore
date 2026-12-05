@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+private_uploads/
+staticfiles/
+media/
+*.sqlite3-journal

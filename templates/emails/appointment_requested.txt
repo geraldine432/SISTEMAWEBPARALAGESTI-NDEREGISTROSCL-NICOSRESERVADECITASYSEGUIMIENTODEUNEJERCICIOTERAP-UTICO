@@ -1,0 +1,7 @@
+Solicitud de cita recibida en FIMED
+
+Hola {% if recipient_kind == "paciente" %}{{ patient_name }}{% else %}{{ therapist_name }}{% endif %}:
+
+{% if recipient_kind == "paciente" %}Recibimos tu solicitud para {{ starts_at|date:"d/m/Y" }} a las {{ starts_at|date:"H:i" }} con {{ therapist_name }}. La cita está pendiente de confirmación; el centro te avisará cuando se confirme.{% else %}Tienes una solicitud de cita pendiente de confirmación para {{ patient_name }}, el {{ starts_at|date:"d/m/Y" }} a las {{ starts_at|date:"H:i" }}.{% endif %}
+
+FIMED · Centro de fisioterapia

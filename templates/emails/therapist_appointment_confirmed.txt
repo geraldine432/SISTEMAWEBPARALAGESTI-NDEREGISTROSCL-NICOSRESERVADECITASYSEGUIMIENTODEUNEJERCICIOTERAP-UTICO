@@ -1,0 +1,7 @@
+Cita confirmada asignada en FIMED
+
+Hola {{ patient_name }}:
+
+La cita fue confirmada para el {{ starts_at|date:"d/m/Y" }} a las {{ starts_at|date:"H:i" }}. Revisa la agenda en tu panel FIMED si necesitas más información.
+
+FIMED · Centro de fisioterapia

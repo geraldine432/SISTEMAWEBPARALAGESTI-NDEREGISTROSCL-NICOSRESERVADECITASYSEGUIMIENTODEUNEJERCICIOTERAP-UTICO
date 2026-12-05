@@ -1,0 +1,11 @@
+Hola {{ patient_name }},
+
+Tu cita de fisioterapia ha sido confirmada.
+
+Fecha: {{ starts_at|date:"l, d/m/Y" }}
+Hora: {{ starts_at|date:"H:i" }} (hora local de Bolivia)
+Profesional: {{ therapist_name }}
+
+Si necesitas reprogramar o cancelar, comunicate con el centro con anticipacion.
+
+FIMED | Atencion fisioterapeutica

@@ -1,0 +1,9 @@
+Hola {{ patient_name }},
+
+Tu fisioterapeuta habilito una videollamada para tu cita del {{ starts_at|date:"d/m/Y" }} a las {{ starts_at|date:"H:i" }}.
+
+Entra aqui: {{ join_url }}
+
+El enlace es privado y vence dos horas despues del horario de la cita. Abrelo desde un navegador actualizado y permite el acceso a camara y microfono.
+
+FIMED
