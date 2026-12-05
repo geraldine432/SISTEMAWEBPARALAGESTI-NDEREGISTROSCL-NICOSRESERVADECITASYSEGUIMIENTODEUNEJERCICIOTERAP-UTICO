@@ -232,8 +232,6 @@ El análisis de movimiento usa MediaPipe Pose en el navegador para estimar ángu
 
 ## Despliegue
 
-`runserver` es para desarrollo local. Antes de desplegar, configura `FIMED_DEBUG=false`, un `FIMED_SECRET_KEY` aleatorio, `FIMED_ALLOWED_HOSTS`, HTTPS, SMTP si se enviarán correos, una base de datos y almacenamiento persistente con copias de seguridad. Configura también `STATIC_ROOT` y el servicio de archivos estáticos de la plataforma de despliegue. No publiques datos reales de pacientes en repositorios ni entornos de demostración.
-=======
+`runserver` es para desarrollo local. Antes de desplegar, configura `FIMED_DEBUG=false`, un `FIMED_SECRET_KEY` aleatorio, `FIMED_ALLOWED_HOSTS`, HTTPS, SMTP si se enviarán correos, una base de datos y almacenamiento persistente con copias de seguridad. Configura también `STATIC_ROOT` y el servicio de archivos estáticos de la plataforma de despliegue.
 # SISTEMAWEBPARALAGESTI-NDEREGISTROSCL-NICOSRESERVADECITASYSEGUIMIENTODEUNEJERCICIOTERAP-UTICO
 “SISTEMA WEB PARA LA GESTIÓN DE REGISTROS CLÍNICOS, RESERVA DE CITAS Y SEGUIMIENTO DE UN EJERCICIO TERAPÉUTICO MEDIANTE VISIÓN ARTIFICIAL”
->>>>>>> 86decb761675ad07b643a702f50370342d619112
