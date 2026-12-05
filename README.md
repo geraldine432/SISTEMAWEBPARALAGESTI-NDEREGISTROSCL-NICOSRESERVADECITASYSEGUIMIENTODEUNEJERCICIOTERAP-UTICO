@@ -44,6 +44,7 @@ La solución es una plataforma web integrada que centraliza la gestión de regis
 - **Grabaciones de ejercicios:** el fisioterapeuta graba una demostración, añade instrucciones y aprueba el material antes de compartirlo con el paciente mediante el portal o un enlace único por sesión.
 - **Sesiones remotas:** acceso a videollamada asociado a una cita y sujeto a evaluación, consentimiento y autorización profesional.
 
+
 ## Funcionamiento previsto
 
 1. El visitante consulta la información pública y solicita una cita desde el asistente o el formulario disponible.
@@ -232,3 +233,7 @@ El análisis de movimiento usa MediaPipe Pose en el navegador para estimar ángu
 ## Despliegue
 
 `runserver` es para desarrollo local. Antes de desplegar, configura `FIMED_DEBUG=false`, un `FIMED_SECRET_KEY` aleatorio, `FIMED_ALLOWED_HOSTS`, HTTPS, SMTP si se enviarán correos, una base de datos y almacenamiento persistente con copias de seguridad. Configura también `STATIC_ROOT` y el servicio de archivos estáticos de la plataforma de despliegue. No publiques datos reales de pacientes en repositorios ni entornos de demostración.
+=======
+# SISTEMAWEBPARALAGESTI-NDEREGISTROSCL-NICOSRESERVADECITASYSEGUIMIENTODEUNEJERCICIOTERAP-UTICO
+“SISTEMA WEB PARA LA GESTIÓN DE REGISTROS CLÍNICOS, RESERVA DE CITAS Y SEGUIMIENTO DE UN EJERCICIO TERAPÉUTICO MEDIANTE VISIÓN ARTIFICIAL”
+>>>>>>> 86decb761675ad07b643a702f50370342d619112
